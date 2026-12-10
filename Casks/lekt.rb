@@ -1,6 +1,6 @@
 cask "lekt" do
-  version "1.9.4"
-  sha256 "c0a2c9bd0da8c612e6ede85336f88ce20ae789be6f840ce68e1e69a89f3cc8cf"
+  version "1.9.5"
+  sha256 "a6c8dc5c12121fdd9ab2c6aaac214750a71f6b12bd93b3ef4641756da50ebd43"
 
   url "https://lektpdf.com/download/Lekt_#{version}_aarch64.dmg"
   name "Lekt"
